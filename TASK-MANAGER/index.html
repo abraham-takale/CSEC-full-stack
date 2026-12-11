@@ -32,13 +32,66 @@
             <p>Welcome to your personal task manager dashboard.</p>
             <!--TASK statictics-->
             <section arial-label="Task statistics">
-                <article><h3>Total Tasks</h3><p>15</p></article>
-                <article><h3>Completed Tasks</h3><p>7</p></article>
-                <article><h3>Pending Tasks</h3><P>5</P></article>
-                <article><h3>Overdue Tasks</h3><p>3</p></article>
+                <article><h3>1. Total Tasks: 15</h3></article>
+                <article><h3>2. Completed Tasks: 7</h3></article>
+                <article><h3>3. Pending Tasks: 4</h3></article>
+                <article><h3>4. Overdue Tasks: 3</h3></article>
             </section>
         </section>
-        
+        <!-- Task Search and Filtering Section -->
+         <p>
+<section id="task-filter">
+
+    <h2>Search and Filter Tasks</h2>
+
+    <p><h4>Find tasks by their names, categories, or status.</h4></p>
+
+    <form action="#" method="get">
+
+        <fieldset>
+
+            <legend><h1>Search Tasks</h1></legend>
+
+            <!-- Search by Task Name -->
+            <label for="search-task"><h3>Search by Task Name:</label>
+            <input
+                type="search"
+                id="search-task"
+                name="search"
+                placeholder="Enter task name"
+            ></h3>
+
+            <!-- Filter by Category --><h3>
+            <label for="filter-category">Filter by Category:</label>
+
+            <select id="filter-category" name="category">
+                <option value="">All Categories</option>
+                <option value="personal">Personal</option>
+                <option value="education">Education</option>
+                <option value="work">Work</option>
+                <option value="health">Health</option>
+                <option value="other">Other</option>
+            </select></h3>
+
+            <!-- Filter by Status --><h3>
+            <label for="filter-status">Filter by Status:</label>
+
+            <select id="filter-status" name="status">
+                <option value="">All Statuses</option>
+                <option value="pending">Pending</option>
+                <option value="in-progress">In Progress</option>
+                <option value="completed">Completed</option>
+            </select></h3>
+
+            <!-- Search Button -->
+             
+            <button type="submit"><strong>Search Tasks</strong></button>
+
+        </fieldset>
+
+    </form>
+
+</section></p>
 <!-- Task Creation Section -->
 <section id="create-task">
 
@@ -49,51 +102,57 @@
     <form action="#" method="post">
 
         <fieldset>
-            <legend>Task Information</legend>
+            <legend><h1>Task Information</h1></legend>
 
             <!-- Task Title -->
-            <label for="task-title">Task Title:</label>
+             <p><h2>
+            <label for="task-title">Task Title:</label><br>
             <input
                 type="text"
                 id="task-title"
                 name="task_title"
                 placeholder="Enter task title"
                 required
-            >
+            ></h2></p>
 
             <!-- Description -->
-            <label for="task-description">Description:</label>
+             <p><h2>
+            <label for="task-description">Description:</label><br>
             <textarea
                 id="task-description"
                 name="task_description"
                 rows="4"
                 placeholder="Describe your task"
-            ></textarea>
+            ></textarea></h2>
+            </p>
 
             <!-- Due Date -->
-            <label for="due-date">Due Date:</label>
+             <p><h2>
+            <label for="due-date">Due Date:</label><br>
             <input
                 type="date"
                 id="due-date"
                 name="due_date"
                 required
-            >
+            ></h2></p>
 
         </fieldset>
 
         <fieldset>
-            <legend>Task Organization</legend>
+            <legend><h1>Task Organization</h1></legend>
 
             <!-- Priority -->
-            <label for="priority">Priority:</label>
+             <p>
+            <label for="priority"><h2>Priority:</label>
             <select id="priority" name="priority" required>
                 <option value="">Select Priority</option>
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
-            </select>
+            </select></h2></p>
 
             <!-- Category -->
+             <p><h2>
             <label for="category">Category:</label>
             <select id="category" name="category" required>
                 <option value="">Select Category</option>
@@ -102,20 +161,21 @@
                 <option value="work">Work</option>
                 <option value="health">Health</option>
                 <option value="other">Other</option>
-            </select>
+            </select></h2></p>
 
             <!-- Status -->
+             <p><h2>
             <label for="status">Status:</label>
             <select id="status" name="status" required>
                 <option value="pending">Pending</option>
                 <option value="in-progress">In Progress</option>
                 <option value="completed">Completed</option>
-            </select>
+            </select></h2></p>
 
         </fieldset>
 
         <fieldset>
-            <legend>Task Reminder</legend>
+            <legend><h1>Task Reminder</h1></legend>
 
             <input
                 type="checkbox"
@@ -128,10 +188,10 @@
                 Enable task reminder
             </label>
 
-        </fieldset>
+        </fieldset><br>
 
         <!-- Submit Button -->
-        <button type="submit">Submit Task</button>
+        <button type="submit"><h2>Submit Task</h2></button>
 
     </form>
 
@@ -145,7 +205,7 @@
 
     <table>
 
-        <caption>Personal Task List</caption>
+        <caption><h2>Personal Task List</h2></caption>
 
         <thead>
             <tr>
@@ -316,58 +376,7 @@
 
 </section>
 
-<!-- Task Search and Filtering Section -->
-<section id="task-filter">
 
-    <h2>Search and Filter Tasks</h2>
-
-    <p>Find tasks by their names, categories, or status.</p>
-
-    <form action="#" method="get">
-
-        <fieldset>
-
-            <legend>Search Tasks</legend>
-
-            <!-- Search by Task Name -->
-            <label for="search-task">Search by Task Name:</label>
-            <input
-                type="search"
-                id="search-task"
-                name="search"
-                placeholder="Enter task name"
-            >
-
-            <!-- Filter by Category -->
-            <label for="filter-category">Filter by Category:</label>
-
-            <select id="filter-category" name="category">
-                <option value="">All Categories</option>
-                <option value="personal">Personal</option>
-                <option value="education">Education</option>
-                <option value="work">Work</option>
-                <option value="health">Health</option>
-                <option value="other">Other</option>
-            </select>
-
-            <!-- Filter by Status -->
-            <label for="filter-status">Filter by Status:</label>
-
-            <select id="filter-status" name="status">
-                <option value="">All Statuses</option>
-                <option value="pending">Pending</option>
-                <option value="in-progress">In Progress</option>
-                <option value="completed">Completed</option>
-            </select>
-
-            <!-- Search Button -->
-            <button type="submit">Search Tasks</button>
-
-        </fieldset>
-
-    </form>
-
-</section>
  </main>
 
 <!-- Footer Section -->
