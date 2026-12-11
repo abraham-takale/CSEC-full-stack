@@ -38,30 +38,39 @@
                 <article><h3>Overdue Tasks</h3><p>3</p></article>
             </section>
         </section>
-        <!--task creation section-->
-        <section id ="create-task">
-            <h2>Create a New Task</h2>
-            <P>Enter your task information below.</P>
-            <form action ="#" method="post">
-                <fieldset>
-                    <legend>Task Information</legend>
-                    <!--task title-->
-                    <label for="task-title">Task Title:</label>
-                    <input
-                    type="text"
-                    id="task-title"
-                    name="task_title"
-                    placeholder="Enter task title"
-                    required
-                    >
-                    <!--description-->
-                    <label for ="task-description">Description:</label>
-                    <textarea 
-                    id="task-description"
-                    name="task_description"
-                    rows="4"
-                    placeholder="describe your task"></textarea>
-                     <!-- Due Date -->
+        
+<!-- Task Creation Section -->
+<section id="create-task">
+
+    <h2>Create a New Task</h2>
+
+    <p>Enter your task information below.</p>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Task Information</legend>
+
+            <!-- Task Title -->
+            <label for="task-title">Task Title:</label>
+            <input
+                type="text"
+                id="task-title"
+                name="task_title"
+                placeholder="Enter task title"
+                required
+            >
+
+            <!-- Description -->
+            <label for="task-description">Description:</label>
+            <textarea
+                id="task-description"
+                name="task_description"
+                rows="4"
+                placeholder="Describe your task"
+            ></textarea>
+
+            <!-- Due Date -->
             <label for="due-date">Due Date:</label>
             <input
                 type="date"
@@ -75,8 +84,7 @@
         <fieldset>
             <legend>Task Organization</legend>
 
-
-                 <!-- Priority -->
+            <!-- Priority -->
             <label for="priority">Priority:</label>
             <select id="priority" name="priority" required>
                 <option value="">Select Priority</option>
@@ -84,7 +92,8 @@
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
             </select>
-             <!-- Category -->
+
+            <!-- Category -->
             <label for="category">Category:</label>
             <select id="category" name="category" required>
                 <option value="">Select Category</option>
@@ -94,6 +103,7 @@
                 <option value="health">Health</option>
                 <option value="other">Other</option>
             </select>
+
             <!-- Status -->
             <label for="status">Status:</label>
             <select id="status" name="status" required>
@@ -103,8 +113,56 @@
             </select>
 
         </fieldset>
-            </form>
-        </section>
+
+        <fieldset>
+            <legend>Task Reminder</legend>
+
+            <input
+                type="checkbox"
+                id="task-reminder"
+                name="task_reminder"
+                value="yes"
+            >
+
+            <label for="task-reminder">
+                Enable task reminder
+            </label>
+
+        </fieldset>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Task</button>
+
+    </form>
+
+</section>
+<!-- Task List Section -->
+<section id="tasks">
+
+    <h2>My Tasks</h2>
+
+    <p>View and manage your existing tasks.</p>
+
+    <table>
+
+        <caption>Personal Task List</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Completion</th>
+                <th scope="col">Task Title</th>
+                <th scope="col">Description</th>
+                <th scope="col">Due Date</th>
+                <th scope="col">Priority</th>
+                <th scope="col">Category</th>
+                <th scope="col">Status</th>
+                <th scope="col">Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+
     </main>
 </body>
 </html>
