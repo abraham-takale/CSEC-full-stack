@@ -183,3 +183,20 @@ body {
     transform: translateY(-4px);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
 }
+/* Card Icons */
+
+.stat-icon {
+    font-size: 2rem;
+}
+/* Statistics Information */
+
+.stat-info h3 {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    line-height: 1.2;
+}
+
+.stat-info p {
+    color: var(--muted-color);
+    font-size: 0.9rem;
+}
