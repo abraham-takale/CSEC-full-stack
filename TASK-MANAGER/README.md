@@ -97,7 +97,7 @@ This is an HTML-only practical assignment.
 
 ## Developer
 
-**Abrahaam Gaaddisee**
+**Abraham  Takale**
 
 Software Engineering Student  
 Adama Science and Technology University (ASTU), Ethiopia.
