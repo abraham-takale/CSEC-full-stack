@@ -37,15 +37,40 @@
     </header>
     <main>
         <!--Dashboard-->
-        <section id ="dashboard">
+        <section id="dashboard" class="dashboard">
+             <div class="section-heading">
             <h2>Dashboard Overview</h2>
-            <p>Welcome to your personal task manager dashboard.</p>
+            <p>Welcome to your personal task manager dashboard.</p></div>
             <!--TASK statictics-->
-            <section arial-label="Task statistics">
-                <article><h3>1. Total Tasks: 15</h3></article>
-                <article><h3>2. Completed Tasks: 7</h3></article>
-                <article><h3>3. Pending Tasks: 4</h3></article>
-                <article><h3>4. Overdue Tasks: 3</h3></article>
+             <section class="stats-grid" aria-label="Task statistics">
+                <article class="stat-card total-card">
+            <div class="stat-icon">📋</div>
+            <div class="stat-info">
+                <h3>15</h3>
+                <p>Total Tasks</p>
+            </div>
+        </article>
+                <article class="stat-card completed-card">
+            <div class="stat-icon">✅</div>
+            <div class="stat-info">
+                <h3>7</h3>
+                <p>Completed Tasks</p>
+            </div>
+        </article>
+                 <article class="stat-card pending-card">
+            <div class="stat-icon">⏳</div>
+            <div class="stat-info">
+                <h3>4</h3>
+                <p>Pending Tasks</p>
+            </div>
+        </article>
+                <article class="stat-card overdue-card">
+            <div class="stat-icon">⚠️</div>
+            <div class="stat-info">
+                <h3>3</h3>
+                <p>Overdue Tasks</p>
+            </div>
+        </article>
             </section>
         </section>
         <!-- Task Search and Filtering Section -->
