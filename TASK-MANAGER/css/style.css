@@ -217,3 +217,18 @@ body {
 .overdue-card {
     border-left-color: var(--danger-color);
 }
+/* Tablet */
+
+@media (min-width: 768px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop */
+
+@media (min-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

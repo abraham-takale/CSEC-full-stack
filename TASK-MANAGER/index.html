@@ -138,19 +138,20 @@
 
 </section></p>
 <!-- Task Creation Section -->
-<section id="create-task">
+<section id="create-task" class="create-task">
 
     <h2>Create a New Task</h2>
 
     <p>Enter your task information below.</p>
 
-    <form action="#" method="post">
+    <form action="#" method="post" class="task-form">
 
-        <fieldset>
+        <fieldset class="form-group">
             <legend><h1>Task Information</h1></legend>
 
             <!-- Task Title -->
-             <p><h2>
+             <div class="form-field">
+             <p>
             <label for="task-title">Task Title:</label><br>
             <input
                 type="text"
@@ -158,28 +159,31 @@
                 name="task_title"
                 placeholder="Enter task title"
                 required
-            ></h2></p>
+            ></p></div>
 
             <!-- Description -->
-             <p><h2>
+             <div class="form-field">
+             <p>
             <label for="task-description">Description:</label><br>
             <textarea
                 id="task-description"
                 name="task_description"
                 rows="4"
                 placeholder="Describe your task"
-            ></textarea></h2>
-            </p>
+            ></textarea>
+            </p></div>
 
             <!-- Due Date -->
-             <p><h2>
+             <div class="form-field">
+             <p>
             <label for="due-date">Due Date:</label><br>
             <input
                 type="date"
                 id="due-date"
                 name="due_date"
                 required
-            ></h2></p>
+            ></p>
+            </div>
 
         </fieldset>
 
@@ -187,17 +191,19 @@
             <legend><h1>Task Organization</h1></legend>
 
             <!-- Priority -->
+             <div class="form-field">
              <p>
-            <label for="priority"><h2>Priority:</label>
+            <label for="priority">Priority:</label>
             <select id="priority" name="priority" required>
                 <option value="">Select Priority</option>
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
-            </select></h2></p>
+            </select></p></div>
 
             <!-- Category -->
-             <p><h2>
+             <div class="form-field">
+             <p>
             <label for="category">Category:</label>
             <select id="category" name="category" required>
                 <option value="">Select Category</option>
@@ -206,16 +212,17 @@
                 <option value="work">Work</option>
                 <option value="health">Health</option>
                 <option value="other">Other</option>
-            </select></h2></p>
+            </select></p></div>
 
             <!-- Status -->
-             <p><h2>
+             <div class="form-field">
+             <p>
             <label for="status">Status:</label>
             <select id="status" name="status" required>
                 <option value="pending">Pending</option>
                 <option value="in-progress">In Progress</option>
                 <option value="completed">Completed</option>
-            </select></h2></p>
+            </select></p></div>
 
         </fieldset>
 
@@ -236,7 +243,8 @@
         </fieldset><br>
 
         <!-- Submit Button -->
-        <button type="submit"><h2>Submit Task</h2></button>
+         <div class="form-field">
+        <button type="submit">Submit Task</button></div>
 
     </form>
 
