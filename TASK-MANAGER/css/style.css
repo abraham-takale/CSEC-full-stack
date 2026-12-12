@@ -200,3 +200,20 @@ body {
     color: var(--muted-color);
     font-size: 0.9rem;
 }
+/* Individual Card Colors */
+
+.total-card {
+    border-left-color: var(--primary-color);
+}
+
+.completed-card {
+    border-left-color: var(--success-color);
+}
+
+.pending-card {
+    border-left-color: var(--warning-color);
+}
+
+.overdue-card {
+    border-left-color: var(--danger-color);
+}
