@@ -89,3 +89,7 @@ body {
 .nav-list a:hover {
     color: var(--surface-color);
 }
+.nav-list a:focus-visible {
+    outline: 2px solid var(--surface-color);
+    outline-offset: 4px;
+}
