@@ -44,3 +44,14 @@ body {
   /* Shadows */
   --card-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
+/* ==============================
+   3. GLOBAL STYLES
+================================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
