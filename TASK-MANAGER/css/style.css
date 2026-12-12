@@ -86,4 +86,6 @@ body {
     gap: var(--spacing-md);
     list-style: none;
 }
-
+.nav-list a:hover {
+    color: var(--surface-color);
+}
