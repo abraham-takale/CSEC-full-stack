@@ -54,4 +54,29 @@ body {
     line-height: 1.6;
     background-color: var(--background-color);
     color: var(--text-color);
+    
 }
+/* ==============================
+   4. HEADER AND NAVIGATION
+================================= */
+
+.site-header {
+    background-color: var(--secondary-color);
+    color: var(--surface-color);
+    padding: var(--spacing-lg);
+}
+.header-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+/* Logo */
+
+.logo {
+    color: var(--surface-color);
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
