@@ -152,3 +152,10 @@ body {
 .section-heading p {
     color: var(--muted-color);
 }
+/* Statistics Grids */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+}
