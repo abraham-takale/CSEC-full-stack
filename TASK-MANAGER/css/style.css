@@ -111,3 +111,24 @@ body {
     flex-direction: column;
     gap: var(--spacing-md);
 }
+/* Tablet and Desktop */
+
+@media (min-width: 768px) {
+
+    .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .header-right {
+        flex-direction: row;
+        align-items: center;
+        gap: var(--spacing-xl);
+    }
+
+    .nav-list {
+        gap: var(--spacing-lg);
+    }
+
+}
