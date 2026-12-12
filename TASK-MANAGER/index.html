@@ -249,131 +249,171 @@
     </form>
 
 </section>
+
 <!-- Task List Section -->
-<section id="tasks">
+<section id="tasks" class="tasks-section">
 
-    <h2>My Tasks</h2>
+    <div class="section-heading">
+        <h2>My Tasks</h2>
+        <p>View and manage your existing tasks.</p>
+    </div>
 
-    <p>View and manage your existing tasks.</p>
+    <div class="task-grid">
 
-    <table>
+        <!-- Task 1 -->
+        <article class="task-card">
 
-        <caption><h2>Personal Task List</h2></caption>
+            <div class="task-card-header">
+                <h3>Learn HTML Fundamentals</h3>
+                <span class="priority-badge priority-high">High</span>
+            </div>
 
-        <thead>
-            <tr>
-                <th scope="col">Completion</th>
-                <th scope="col">Task Title</th>
-                <th scope="col">Description</th>
-                <th scope="col">Due Date</th>
-                <th scope="col">Priority</th>
-                <th scope="col">Category</th>
-                <th scope="col">Status</th>
-                <th scope="col">Actions</th>
-            </tr>
-        </thead>
+            <p class="task-description">
+                Study HTML elements and semantic structure.
+            </p>
 
-        <tbody>
-            <!-- Task 1 -->
-            <tr>
-                <td>
-                    <input type="checkbox" id="complete-task-1"
-                        name="completed_tasks" value="1">
-                    <label for="complete-task-1">Completed</label>
-                </td>
-                <td>Learn HTML Fundamentals</td>
-                <td>Study HTML elements and semantic structure.</td>
-                <td>2026-12-12</td>
-                <td>High</td>
-                <td>Education</td>
-                <td>In Progress</td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
+            <div class="task-meta">
+                <span>📅 2026-12-12</span>
+                <span>📚 Education</span>
+            </div>
 
-            <!-- Task 2 -->
-            <tr>
-                <td>
-                    <input type="checkbox" id="complete-task-2"
-                        name="completed_tasks" value="2">
-                    <label for="complete-task-2">Completed</label>
-                </td>
-                <td>Practice Python</td>
-                <td>Solve three Python programming problems.</td>
-                <td>2026-12-13</td>
-                <td>High</td>
-                <td>Education</td>
-                <td>Pending</td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
+            <div class="task-card-footer">
+                <span class="status-badge status-progress">
+                    In Progress
+                </span>
 
-            <!-- Task 3 -->
-            <tr>
-                <td>
-                    <input type="checkbox" id="complete-task-3"
-                        name="completed_tasks" value="3">
-                    <label for="complete-task-3">Completed</label>
-                </td>
-                <td>Read a Book</td>
-                <td>Read 20 pages of a technical book.</td>
-                <td>2026-12-14</td>
-                <td>Low</td>
-                <td>Personal</td>
-                <td>Pending</td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </div>
 
-            <!-- Task 4 -->
-            <tr>
-                <td>
-                    <input type="checkbox" id="complete-task-4"
-                        name="completed_tasks" value="4">
-                    <label for="complete-task-4">Completed</label>
-                </td>
-                <td>Complete Bootcamp Assignment</td>
-                <td>Finish the Personal Task Manager HTML project.</td>
-                <td>2026-12-11</td>
-                <td>High</td>
-                <td>Education</td>
-                <td>In Progress</td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
+        </article>
 
-            <!-- Task 5 -->
-            <tr>
-                <td>
-                    <input type="checkbox" id="complete-task-5"
-                        name="completed_tasks" value="5">
-                    <label for="complete-task-5">Completed</label>
-                </td>
-                <td>Exercise</td>
-                <td>Complete a daily physical activity session.</td>
-                <td>2026-12-15</td>
-                <td>Medium</td>
-                <td>Health</td>
-                <td>Pending</td>
-                <td>
-                    <button type="button">Edit</button>
-                    <button type="button">Delete</button>
-                </td>
-            </tr>
+        <!-- Task 2 -->
+        <article class="task-card">
 
-        </tbody>
+            <div class="task-card-header">
+                <h3>Practice Python</h3>
+                <span class="priority-badge priority-high">High</span>
+            </div>
 
-    </table>
+            <p class="task-description">
+                Solve three Python programming problems.
+            </p>
+
+            <div class="task-meta">
+                <span>📅 2026-12-13</span>
+                <span>📚 Education</span>
+            </div>
+
+            <div class="task-card-footer">
+                <span class="status-badge status-pending">
+                    Pending
+                </span>
+
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- Task 3 -->
+        <article class="task-card">
+
+            <div class="task-card-header">
+                <h3>Read a Book</h3>
+                <span class="priority-badge priority-low">Low</span>
+            </div>
+
+            <p class="task-description">
+                Read 20 pages of a technical book.
+            </p>
+
+            <div class="task-meta">
+                <span>📅 2026-12-14</span>
+                <span>👤 Personal</span>
+            </div>
+
+            <div class="task-card-footer">
+                <span class="status-badge status-pending">
+                    Pending
+                </span>
+
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- Task 4 -->
+        <article class="task-card">
+
+            <div class="task-card-header">
+                <h3>Complete Bootcamp Assignment</h3>
+                <span class="priority-badge priority-high">High</span>
+            </div>
+
+            <p class="task-description">
+                Finish the Personal Task Manager HTML project.
+            </p>
+
+            <div class="task-meta">
+                <span>📅 2026-12-11</span>
+                <span>📚 Education</span>
+            </div>
+
+            <div class="task-card-footer">
+                <span class="status-badge status-progress">
+                    In Progress
+                </span>
+
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- Task 5 -->
+        <article class="task-card">
+
+            <div class="task-card-header">
+                <h3>Exercise</h3>
+                <span class="priority-badge priority-medium">Medium</span>
+            </div>
+
+            <p class="task-description">
+                Complete a daily physical activity session.
+            </p>
+
+            <div class="task-meta">
+                <span>📅 2026-12-15</span>
+                <span>❤️ Health</span>
+            </div>
+
+            <div class="task-card-footer">
+                <span class="status-badge status-pending">
+                    Pending
+                </span>
+
+                <div class="task-actions">
+                    <button type="button" class="edit-btn">Edit</button>
+                    <button type="button" class="delete-btn">Delete</button>
+                </div>
+            </div>
+
+        </article>
+
+    </div>
 
 </section>
+
 
 <!-- Task Categories Section -->
 <section id="categories">
