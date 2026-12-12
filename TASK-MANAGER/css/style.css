@@ -585,3 +585,83 @@ textarea.form-control {
     }
 
 }
+/* =========================
+   TASK CATEGORIES
+========================= */
+
+.categories-section {
+  padding: var(--spacing-lg);
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+.category-card {
+  background-color: var(--surface-color);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--card-shadow);
+  border-top: 4px solid var(--primary-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.category-icon {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.category-card h3 {
+  color: var(--secondary-color);
+  margin-bottom: var(--spacing-sm);
+}
+
+.category-card p {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+}
+
+/* Individual category colors */
+
+.personal-category {
+  border-top-color: #8b5cf6;
+}
+
+.education-category {
+  border-top-color: #2563eb;
+}
+
+.work-category {
+  border-top-color: #f59e0b;
+}
+
+.health-category {
+  border-top-color: #16a34a;
+}
+
+.other-category {
+  border-top-color: #64748b;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1024px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

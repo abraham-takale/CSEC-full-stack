@@ -84,59 +84,62 @@
 
 </section>
         <!-- Task Search and Filtering Section -->
-         <p>
-<section id="task-filter">
-
+<section id="task-filter" class="filter-section">
+  <div class="section-heading">
     <h2>Search and Filter Tasks</h2>
+    <p>Find tasks quickly using the search and filter options.</p>
+  </div>
 
-    <p><h4>Find tasks by their names, categories, or status.</h4></p>
+  <form class="filter-form">
+    <div class="filter-controls">
 
-    <form action="#" method="get">
+      <div class="filter-field">
+        <label for="search">Search Tasks</label>
+        <input
+          type="search"
+          id="search"
+          class="form-control"
+          placeholder="Search by task title..."
+        >
+      </div>
 
-        <fieldset>
+      <div class="filter-field">
+        <label for="filter-category">Category</label>
+        <select id="filter-category" class="form-control">
+          <option value="">All Categories</option>
+          <option value="personal">Personal</option>
+          <option value="education">Education</option>
+          <option value="work">Work</option>
+          <option value="health">Health</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
 
-            <legend><h1>Search Tasks</h1></legend>
+      <div class="filter-field">
+        <label for="filter-status">Status</label>
+        <select id="filter-status" class="form-control">
+          <option value="">All Statuses</option>
+          <option value="pending">Pending</option>
+          <option value="in-progress">In Progress</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
 
-            <!-- Search by Task Name -->
-            <label for="search-task"><h3>Search by Task Name:</label>
-            <input
-                type="search"
-                id="search-task"
-                name="search"
-                placeholder="Enter task name"
-            ></h3>
+      <div class="filter-field">
+        <label for="filter-priority">Priority</label>
+        <select id="filter-priority" class="form-control">
+          <option value="">All Priorities</option>
+          <option value="high">High</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+        </select>
+      </div>
 
-            <!-- Filter by Category --><h3>
-            <label for="filter-category">Filter by Category:</label>
+    </div>
 
-            <select id="filter-category" name="category">
-                <option value="">All Categories</option>
-                <option value="personal">Personal</option>
-                <option value="education">Education</option>
-                <option value="work">Work</option>
-                <option value="health">Health</option>
-                <option value="other">Other</option>
-            </select></h3>
-
-            <!-- Filter by Status --><h3>
-            <label for="filter-status">Filter by Status:</label>
-
-            <select id="filter-status" name="status">
-                <option value="">All Statuses</option>
-                <option value="pending">Pending</option>
-                <option value="in-progress">In Progress</option>
-                <option value="completed">Completed</option>
-            </select></h3>
-
-            <!-- Search Button -->
-             
-            <button type="submit"><strong>Search Tasks</strong></button>
-
-        </fieldset>
-
-    </form>
-
-</section></p>
+    <button type="submit" class="filter-btn">Search Tasks</button>
+  </form>
+</section>
 <!-- Task Creation Section -->
 <section id="create-task" class="create-task">
 
