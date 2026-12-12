@@ -740,3 +740,64 @@ textarea.form-control {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+/* =========================
+   FOOTER
+========================= */
+
+.site-footer {
+  background-color: var(--secondary-color);
+  color: var(--surface-color);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-info h2 {
+  font-size: 1.6rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.footer-info p {
+  color: #cbd5e1;
+  max-width: 450px;
+}
+
+.footer-contact h3 {
+  margin-bottom: var(--spacing-md);
+}
+
+.footer-contact p {
+  color: #cbd5e1;
+  margin-bottom: var(--spacing-sm);
+}
+
+.footer-bottom {
+  border-top: 1px solid #475569;
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-md);
+  text-align: center;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+/* Desktop */
+
+@media (min-width: 768px) {
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .footer-info,
+  .footer-contact {
+    flex: 1;
+  }
+}
