@@ -93,3 +93,13 @@ body {
     outline: 2px solid var(--surface-color);
     outline-offset: 4px;
 }
+/* User Information */
+
+.user-info h2 {
+    font-size: 1.1rem;
+    color: var(--surface-color);
+}
+.user-info p {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+}
