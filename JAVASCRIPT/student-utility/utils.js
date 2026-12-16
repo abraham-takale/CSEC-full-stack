@@ -26,3 +26,5 @@ const filterStudents = (students, minscore) => {
 };
 //check quation 2
 console.log(filterStudents(students, 70));
+const scores = students.map((student) => student.score);
+console.log(scores);
