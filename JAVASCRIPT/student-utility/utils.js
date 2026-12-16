@@ -42,3 +42,15 @@ const averageScore = (students) => {
 };
 // test code
 console.log(averageScore(students));
+
+// Question 4: Search students by name
+const searchByName = (students, query) => {
+  return students.filter((student) =>
+    student.name.toLowerCase().includes(query.toLowerCase()),
+  );
+};
+console.log(searchByName(students, "sam"));
+
+console.log(searchByName(students, "HAN"));
+
+console.log(searchByName(students, "xyz"));
