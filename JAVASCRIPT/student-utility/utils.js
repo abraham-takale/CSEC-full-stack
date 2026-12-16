@@ -26,10 +26,19 @@ const filterStudents = (students, minscore) => {
 };
 //check quation 2
 console.log(filterStudents(students, 70));
-// get students score
-const scores = students.map((student) => student.score);
-console.log(scores);
-// to get total sumation
-const total = scores.reduce((sum, score) => sum + score, 0);
+// quastion 3 :calculate average score
+const averageScore = (students) => {
+  if (students.length === 0) {
+    return 0;
+  }
+  // get students score
+  const scores = students.map((student) => student.score);
+  // to get total sumation
+  const total = scores.reduce((sum, score) => sum + score, 0);
 
-console.log(total);
+  // to get average total
+  const average = total / students.length;
+  return Number(average.toFixed(2));
+};
+// test code
+console.log(averageScore(students));
