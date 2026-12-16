@@ -15,3 +15,14 @@ const calculateGrade = (score) => {
     return "F";
   }
 };
+console.log(calculateGrade(85));
+console.log(calculateGrade(90));
+console.log(calculateGrade(65));
+console.log(calculateGrade(90));
+console.log(calculateGrade(48));
+// quation 2 : filter students by minimum score
+const filterStudents = (students, minscore) => {
+  return students.filter((objec) => objec.score >= minscore);
+};
+//check quation 2
+console.log(filterStudents(students, 70));
