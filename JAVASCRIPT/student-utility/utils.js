@@ -26,5 +26,10 @@ const filterStudents = (students, minscore) => {
 };
 //check quation 2
 console.log(filterStudents(students, 70));
+// get students score
 const scores = students.map((student) => student.score);
 console.log(scores);
+// to get total sumation
+const total = scores.reduce((sum, score) => sum + score, 0);
+
+console.log(total);
