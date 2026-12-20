@@ -35,12 +35,8 @@ const averageScore = (students) => {
   }
   // get students score
   const scores = students.map((student) => student.score);
-  //check code
-  console.log(scores);
   // to get total sumation
   const total = scores.reduce((sum, score) => sum + score, 0);
-  //check code
-  console.log(total);
   // to get average
   const average = total / students.length;
   return Number(average.toFixed(2));
