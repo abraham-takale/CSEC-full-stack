@@ -26,7 +26,7 @@ A simple and user-friendly web application that allows users to search for count
 https://countries.dev/docs
 
 ## Live Demo
-Add your GitHub Pages URL here.
+https://github.com/abraham-takale/CSEC-full-stack/tree/main/country-finder
 
 ## Author
-Your Name
+Abraham
