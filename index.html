@@ -3,15 +3,180 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>My JavaScript Projects</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #0f172a, #1e3a8a);
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px 20px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 900px;
+        text-align: center;
+      }
+
+      .tag {
+        display: inline-block;
+        background: rgba(96, 165, 250, 0.15);
+        color: #93c5fd;
+        padding: 8px 18px;
+        border-radius: 30px;
+        font-size: 13px;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        font-size: clamp(32px, 6vw, 48px);
+        margin-bottom: 15px;
+      }
+
+      .subtitle {
+        color: #cbd5e1;
+        font-size: 17px;
+        line-height: 1.6;
+        margin-bottom: 45px;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.09);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        padding: 35px 25px;
+        border-radius: 18px;
+        transition: 0.3s ease;
+        backdrop-filter: blur(10px);
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.15);
+        border-color: #60a5fa;
+      }
+
+      .icon {
+        font-size: 48px;
+        margin-bottom: 20px;
+      }
+
+      .card h2 {
+        font-size: 23px;
+        margin-bottom: 12px;
+      }
+
+      .card p {
+        color: #cbd5e1;
+        line-height: 1.6;
+        margin-bottom: 25px;
+      }
+
+      .btn {
+        display: inline-block;
+        text-decoration: none;
+        background: #2563eb;
+        color: white;
+        padding: 12px 24px;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #60a5fa;
+        color: #0f172a;
+      }
+
+      footer {
+        margin-top: 45px;
+        color: #94a3b8;
+        font-size: 14px;
+      }
+
+      footer a {
+        color: #93c5fd;
+        text-decoration: none;
+      }
+
+      @media (max-width: 600px) {
+        .projects {
+          grid-template-columns: 1fr;
+        }
+
+        .card {
+          padding: 28px 20px;
+        }
+      }
+    </style>
   </head>
+
   <body>
-    <h1>My JavaScript Projects</h1>
+    <main class="container">
+      <span class="tag">JAVASCRIPT • FETCH API • PROJECTS</span>
 
-    <h2>Country Finder</h2>
-    <a href="country-finder/">Explore Countries</a>
+      <h1>My JavaScript Projects 🚀</h1>
 
-    <h2>Weather App</h2>
-    <a href="weather-app/">Check Weather</a>
+      <p class="subtitle">
+        Exploring the power of JavaScript through real-world API projects.
+        Learn, build, and discover!
+      </p>
+
+      <section class="projects">
+        <!-- Country Finder -->
+        <div class="card">
+          <div class="icon">🌍</div>
+
+          <h2>Country Finder</h2>
+
+          <p>
+            Explore countries around the world. Discover flags, capitals,
+            regions, and population.
+          </p>
+
+          <a href="country-finder/" class="btn"> Explore Countries → </a>
+        </div>
+
+        <!-- Weather App -->
+        <div class="card">
+          <div class="icon">🌤️</div>
+
+          <h2>Weather App</h2>
+
+          <p>
+            Check current weather conditions. Discover temperature, wind speed,
+            and humidity.
+          </p>
+
+          <a href="weather-app/" class="btn"> Check Weather → </a>
+        </div>
+      </section>
+
+      <footer>
+        <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+        <p>
+          <a href="https://github.com/abraham-takale/CSEC-full-stack">
+            View GitHub Repository
+          </a>
+        </p>
+      </footer>
+    </main>
   </body>
 </html>
