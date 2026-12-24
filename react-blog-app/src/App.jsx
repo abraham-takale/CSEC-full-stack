@@ -3,6 +3,7 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
 import PostList from "./pages/PostList.jsx";
 import PostDetail from "./pages/PostDetail.jsx";
+import NewPost from "./pages/NewPost.jsx";
 function App() {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -18,6 +19,9 @@ function App() {
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
   }, []);
+  function addPost(post) {
+    setPosts((prev) => [post, ...prev]);
+  }
   return (
     <>
       <Navbar />
@@ -33,7 +37,7 @@ function App() {
               <PostDetail posts={posts} loading={loading} error={error} />
             }
           />
-          <Route path="/new" element={<h1>New post</h1>} />
+          <Route path="/new" element={<NewPost onAddPost={addPost} />} />
           <Route path="/about" element={<h1>About</h1>} />
           <Route path="*" element={<h1>404 - Page not found</h1>} />
         </Routes>
