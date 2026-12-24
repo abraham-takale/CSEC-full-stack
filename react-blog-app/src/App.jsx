@@ -4,6 +4,8 @@ import Navbar from "./components/Navbar.jsx";
 import PostList from "./pages/PostList.jsx";
 import PostDetail from "./pages/PostDetail.jsx";
 import NewPost from "./pages/NewPost.jsx";
+import About from "./pages/About.jsx";
+import NotFound from "./pages/NotFound.jsx";
 function App() {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -38,8 +40,8 @@ function App() {
             }
           />
           <Route path="/new" element={<NewPost onAddPost={addPost} />} />
-          <Route path="/about" element={<h1>About</h1>} />
-          <Route path="*" element={<h1>404 - Page not found</h1>} />
+          <Route path="/about" element={<About />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
     </>
