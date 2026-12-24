@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
 import PostList from "./pages/PostList.jsx";
+import PostDetail from "./pages/PostDetail.jsx";
 function App() {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -26,7 +27,12 @@ function App() {
             path="/"
             element={<PostList posts={posts} loading={loading} error={error} />}
           />
-          <Route path="/posts/:id" element={<h1>Post detail</h1>} />
+          <Route
+            path="/posts/:id"
+            element={
+              <PostDetail posts={posts} loading={loading} error={error} />
+            }
+          />
           <Route path="/new" element={<h1>New post</h1>} />
           <Route path="/about" element={<h1>About</h1>} />
           <Route path="*" element={<h1>404 - Page not found</h1>} />
