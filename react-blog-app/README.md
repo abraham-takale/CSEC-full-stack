@@ -41,4 +41,4 @@ New posts are kept in memory, so they disappear after a page refresh.
 
 ## Live Demo
 
-Add your live URL here after deploying.
+https://react-blog-app-six-opal.vercel.app/
