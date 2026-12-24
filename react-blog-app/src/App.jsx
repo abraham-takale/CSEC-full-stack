@@ -12,12 +12,12 @@ function App() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("https://jsonplaceholder.typicode.com/posts?_limit=10")
+    fetch("https://dummyjson.com/posts?limit=10")
       .then((res) => {
         if (!res.ok) throw new Error("Failed to load posts");
         return res.json();
       })
-      .then((data) => setPosts(data))
+      .then((data) => setPosts(data.posts))
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
   }, []);
