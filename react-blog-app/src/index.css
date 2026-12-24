@@ -141,3 +141,35 @@ button:hover {
   color: #d92d20;
   font-size: 0.9rem;
 }
+.navbar {
+  z-index: 10;
+  align-items: center;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #5b4ee6, #9b4de0);
+  box-shadow: 0 4px 20px rgba(91, 78, 230, 0.35);
+}
+
+.logo {
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-right: auto;
+}
+
+.navbar a {
+  color: white;
+  transition:
+    background 0.25s,
+    transform 0.25s;
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.navbar a.active {
+  background: white;
+  color: #5b4ee6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
