@@ -81,6 +81,18 @@ app.delete("/students/:id", (req, res) => {
   res.status(200).json({ message: "Student deleted", student: deleted });
 });
 
+// Unknown routes
+app.use((req, res) => {
+  res.status(404).json({ message: "Route not found" });
+});
+
+// Errors
+app.use((err, req, res, next) => {
+  const status = err.status || 500;
+  const message =
+    status === 500 ? "Internal server error" : "Invalid request body";
+  res.status(status).json({ message });
+});
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
 });
