@@ -69,6 +69,17 @@ app.put("/students/:id", (req, res) => {
 
   res.status(200).json(student);
 });
+// Delete a student
+app.delete("/students/:id", (req, res) => {
+  const index = students.findIndex((s) => s.id === Number(req.params.id));
+
+  if (index === -1) {
+    return res.status(404).json({ message: "Student not found" });
+  }
+
+  const deleted = students.splice(index, 1)[0];
+  res.status(200).json({ message: "Student deleted", student: deleted });
+});
 
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
